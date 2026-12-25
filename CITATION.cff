@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "asv_env_conda"
+message: If you use this software, please cite it with the metadata from this file.
+type: software
+abstract: "asv environment backend for conda: set environment_type = \"conda\" in asv.conf.json and asv builds the benchmark environments with conda."
+authors:
+  - family-names: Goswami
+    given-names: Rohit
+    email: rgoswami@ieee.org
+    orcid: "https://orcid.org/0000-0002-2393-8056"
+repository-code: "https://github.com/HaoZeke/asv_env_conda"
+version: "0.2.3"
